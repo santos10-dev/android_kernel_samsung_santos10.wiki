@@ -1,0 +1,15 @@
+__update/lz4__
+
+Updated to linux/v4.2.4
+
+__update/security__
+
+Updated to common/android-3.4 (2015-09-09)
+
+Following commit kept:
+
+cf7f601c067994f371ba77721d1e45fce61a4569 KEYS: Add payload preparsing opportunity prior to key instantiate or update
+
+__update/uidcputime__
+
+Updated to common/android-3.4 (2015-09-09)
