@@ -13,3 +13,7 @@ cf7f601c067994f371ba77721d1e45fce61a4569 KEYS: Add payload preparsing opportunit
 __update/uidcputime__
 
 Updated to msm/android-msm-hammerhead-3.4-marshmallow (2015-08-18)
+
+__update/zram__
+
+Updated to linux/v3.18.22
