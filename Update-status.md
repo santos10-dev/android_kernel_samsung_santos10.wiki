@@ -24,4 +24,4 @@ Updated to msm/android-msm-hammerhead-3.4-marshmallow (2015-08-18)
 
 __update/zram__
 
-Updated to linux/v3.18.22
+Updated to linux/v3.18.42
